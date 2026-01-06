@@ -2,6 +2,25 @@
 
 Quick and comprehensive testing tools for evaluating an ASUS TUF F15 gaming laptop before purchase.
 
+---
+
+## ⚡ ONE-LINER: Clone & Run
+
+**Open CMD or PowerShell on the laptop and paste:**
+
+```cmd
+git clone https://github.com/cryptokoh/laptest.git && cd laptest && QUICK-HEALTH-CHECK.bat
+```
+
+**Or step by step:**
+```cmd
+git clone https://github.com/cryptokoh/laptest.git
+cd laptest
+QUICK-HEALTH-CHECK.bat
+```
+
+---
+
 ## 🚀 Quick Start (Windows)
 
 After cloning, simply **double-click** one of these files:
